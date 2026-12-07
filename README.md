@@ -1,5 +1,5 @@
 # bi-bankmuamalat-vix-portfolio
-My portfolio from Virtual Internship at Bank Muamalat as Business Intelligence Analyst (November-December 2026)
+My portfolio from Project Based Virtual Internship at Bank Muamalat x Rakamin Academy as Business Intelligence Analyst (November-December 2026)
 
 ## Important Links
 ### 1. GitHub
